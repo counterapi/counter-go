@@ -176,6 +176,8 @@ github.com/counterapi/api v0.228.0 h1:snZySChudabwDTCVANc1KV89B70nJXKo1sytWWhPaC
 github.com/counterapi/api v0.228.0/go.mod h1:7buyNu5i/lctGltXgpI5ae1WLSr8nTcU522SCPMFcmc=
 github.com/counterapi/api v0.229.0 h1:UwmJHDjN6FRBGqNGFvCnl9neHiSEZPE8HtfMQj30S2M=
 github.com/counterapi/api v0.229.0/go.mod h1:7buyNu5i/lctGltXgpI5ae1WLSr8nTcU522SCPMFcmc=
+github.com/counterapi/api v0.235.0 h1:wQvBR8XuzxywsORvK5/iZ1xzfWksa3bHG/O7tmnsa/U=
+github.com/counterapi/api v0.235.0/go.mod h1:7buyNu5i/lctGltXgpI5ae1WLSr8nTcU522SCPMFcmc=
 github.com/cpuguy83/go-md2man/v2 v2.0.2/go.mod h1:tgQtvFlXSQOSOSIRvRPT7W67SCa46tRHOmNcaadrF8o=
 github.com/cpuguy83/go-md2man/v2 v2.0.3/go.mod h1:tgQtvFlXSQOSOSIRvRPT7W67SCa46tRHOmNcaadrF8o=
 github.com/cpuguy83/go-md2man/v2 v2.0.4/go.mod h1:tgQtvFlXSQOSOSIRvRPT7W67SCa46tRHOmNcaadrF8o=
